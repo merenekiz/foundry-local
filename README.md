@@ -134,14 +134,14 @@ Tüm ayarlar [`config.py`](config.py) içindedir:
 | Ayar | Varsayılan | Açıklama |
 |---|---|---|
 | `EMBEDDING_MODEL_ALIAS` | `qwen3-embedding-0.6b` | Metni vektöre çeviren model |
-| `CHAT_MODEL_ALIAS` | `qwen2.5-0.5b` | Cevabı üreten dil modeli |
+| `CHAT_MODEL_ALIAS` | `qwen2.5-1.5b` | Cevabı üreten dil modeli |
 | `DB_PATH` | `rag.db` | SQLite veritabanı dosyası |
 | `DATA_DIR` | `data` | Bilgi tabanı klasörü |
 | `TOP_K` | `3` | Soru başına getirilecek chunk sayısı |
 
 **Cevap kalitesini artırmak** için `CHAT_MODEL_ALIAS`'ı daha büyük bir modelle değiştirin
-(ör. `qwen2.5-1.5b` veya `qwen2.5-7b`). Daha büyük model = daha iyi cevap, daha yavaş yanıt
-ve daha fazla disk/RAM. Katalogdaki modelleri görmek için:
+(ör. `qwen2.5-7b`). Daha büyük model = daha iyi cevap, daha yavaş yanıt ve daha fazla
+disk/RAM. Katalogdaki modelleri görmek için:
 
 ```python
 from foundry_local_sdk import Configuration, FoundryLocalManager

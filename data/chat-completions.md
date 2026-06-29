@@ -10,5 +10,6 @@ akıtan `complete_streaming_chat`.
 Akışlı (streaming) yanıt, her token üretildikçe ekrana yazıldığı için kullanıcıya daha
 etkileşimli bir deneyim sunar.
 
-Bu projede chat modeli olarak qwen2.5-0.5b kullanılır. Küçük modeller daha hızlı yanıt
-verdiğinden, hızlı geri bildirim için tercih edilir.
+Bu projede chat modeli olarak qwen2.5-1.5b kullanılır. Bu boyut, yanıt hızı ile cevap
+kalitesi arasında iyi bir denge sunar; daha büyük modeller daha kaliteli ama daha yavaş
+yanıt verir.
