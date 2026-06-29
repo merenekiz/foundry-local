@@ -30,6 +30,9 @@ def main():
     # Yanıtı token token akıtarak yazdır; etkileşimli his verir.
     print("Cevap: ", end="", flush=True)
     for chunk in chat_client.complete_streaming_chat(messages):
+        # Akışın son/özet parçalarında choices boş gelebilir; atla.
+        if not chunk.choices:
+            continue
         content = chunk.choices[0].delta.content
         if content:
             print(content, end="", flush=True)
