@@ -18,3 +18,6 @@ rag.db
 .vscode/
 .idea/
 .DS_Store
+
+# Sunum/cikti dosyalari
+*.pdf
