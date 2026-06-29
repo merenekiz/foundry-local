@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Yerel veritabanı ve geçici dosyalar
+*.db
+demo.db
+rag.db
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store

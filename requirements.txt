@@ -1,0 +1,7 @@
+# Yerel RAG asistanı bağımlılıkları
+# Windows'ta foundry-local-sdk yerine foundry-local-sdk-winml kullanın.
+foundry-local-sdk>=1.2.0
+openai>=1.0.0
+
+# Opsiyonel web arayüzü (Option B) için:
+# streamlit>=1.30.0
